@@ -1,0 +1,27 @@
+#1
+a=10
+b=20
+sum=(a+b)
+print(sum)
+#2
+z=5
+c=10
+rem=(z%c)
+print(rem)
+#3
+name=input("enter your name:")
+print(type(name))
+#4
+x=34
+y=80
+chk=(x>y)
+print(chk)
+#5
+d=4
+r=16
+avg=(d+r)/2
+print(avg)
+#6
+p=2
+sq=p**2
+print(sq)
